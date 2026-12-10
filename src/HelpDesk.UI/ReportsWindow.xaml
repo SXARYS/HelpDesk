@@ -1,0 +1,24 @@
+﻿<Window x:Class="HelpDesk.UI.ReportsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Отчёты" Height="500" Width="600"
+        WindowStartupLocation="CenterOwner" Loaded="Window_Loaded">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Количество заявок по статусам" FontWeight="Bold" Grid.Row="0"/>
+
+        <DataGrid x:Name="GridStats" Grid.Row="1" AutoGenerateColumns="True"
+                  IsReadOnly="True" Margin="0,10,0,10"/>
+
+        <TextBlock Text="Просроченные заявки" FontWeight="Bold" Grid.Row="2"
+                   VerticalAlignment="Top"/>
+
+        <DataGrid x:Name="GridOverdue" Grid.Row="2" AutoGenerateColumns="True"
+                  IsReadOnly="True" Margin="0,25,0,0"/>
+    </Grid>
+</Window>

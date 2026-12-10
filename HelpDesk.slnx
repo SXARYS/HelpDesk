@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HelpDesk.Core/HelpDesk.Core.csproj" />
+    <Project Path="src/HelpDesk.Data/HelpDesk.Data.csproj" />
+    <Project Path="src/HelpDesk.UI/HelpDesk.UI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HelpDesk.Tests.Unit/HelpDesk.Tests.Unit.csproj" />
+  </Folder>
+</Solution>

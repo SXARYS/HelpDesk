@@ -1,0 +1,42 @@
+﻿<Window x:Class="HelpDesk.UI.AddTicketWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Новая заявка" Height="500" Width="500"
+        WindowStartupLocation="CenterOwner" Loaded="Window_Loaded">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Автор:" Grid.Row="0"/>
+        <ComboBox x:Name="CbAuthor" Grid.Row="0" Margin="80,0,0,5"
+                  DisplayMemberPath="FullName"/>
+
+        <TextBlock Text="Оборудование:" Grid.Row="1"/>
+        <ComboBox x:Name="CbEquipment" Grid.Row="1" Margin="80,0,0,5"
+                  DisplayMemberPath="Name"/>
+
+        <TextBlock Text="Заголовок:" Grid.Row="2"/>
+        <TextBox x:Name="TxtTitle" Grid.Row="2" Margin="80,0,0,5"/>
+
+        <TextBlock Text="Приоритет:" Grid.Row="3"/>
+        <ComboBox x:Name="CbPriority" Grid.Row="3" Margin="80,0,0,5"/>
+
+        <TextBlock Text="Описание:" Grid.Row="4"/>
+        <TextBox x:Name="TxtDescription" Grid.Row="5" Margin="80,0,0,5"
+                 AcceptsReturn="True" TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto"/>
+
+        <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Сохранить" Width="100" Margin="0,0,10,0"
+                    Click="BtnSave_Click"/>
+            <Button Content="Отмена" Width="100" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>

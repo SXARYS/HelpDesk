@@ -1,0 +1,28 @@
+﻿<Window x:Class="HelpDesk.UI.ChangeStatusWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Смена статуса" Height="250" Width="400"
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="TxtInfo" Grid.Row="0" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Новый статус:" Grid.Row="1"/>
+        <ComboBox x:Name="CbNewStatus" Grid.Row="1" Margin="100,0,0,10"/>
+
+        <TextBlock Text="Кто меняет (ID):" Grid.Row="2"/>
+        <TextBox x:Name="TxtChangedBy" Grid.Row="2" Margin="100,0,0,10" Text="1"/>
+
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="OK" Width="100" Margin="0,0,10,0" Click="BtnOk_Click"/>
+            <Button Content="Отмена" Width="100" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>
